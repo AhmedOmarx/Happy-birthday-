@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>عيد ميلاد سعيد يا بسبوسة ✨</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="stars-bg"></div>
+        <div class="loading-container">
+            <div class="loading-content">
+                <div class="loading-text">
+                    <h1 id="loading-title">عيد ميلاد سعيد</h1>
+                    <div class="loading-subtitle" id="loading-subtitle">لبسنت</div>
+                </div>
+                
+                <div class="loading-animation">
+                    <div class="butterfly-animation">
+                        <div class="butterfly">
+                            <i class="fas fa-butterfly"></i>
+                        </div>
+                        <div class="butterfly">
+                            <i class="fas fa-butterfly"></i>
+                        </div>
+                        <div class="butterfly">
+                            <i class="fas fa-butterfly"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <div class="progress-text" id="progress-text">0%</div>
+                    </div>
+                </div>
+                
+                <div class="loading-message" id="loading-message">جاري تحضير مفاجأة خاصة...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main App -->
+    <div id="main-app" class="main-app hidden">
+        <!-- Background Elements -->
+        <div class="background-elements">
+            <div class="floating-heart">💖</div>
+            <div class="floating-heart">💝</div>
+            <div class="floating-star">✨</div>
+            <div class="floating-star">🌟</div>
+            <div class="floating-heart">💗</div>
+        </div>
+
+        <!-- Content Area -->
+        <main id="content-area" class="content-area">
+            
+            <!-- Home Section - UPDATED -->
+            <section id="home" class="page-section active">
+                <div class="hero-section">
+                    <!-- Hero Card -->
+                    <div class="hero-card">
+                        <div class="hero-card-content">
+                            <!-- Profile Frame with Animation -->
+                            <div class="profile-frame">
+                                <div class="profile-image">
+                                    <img src="1.png" alt="لبسنت" id="hero-profile-img">
+                                    <div class="profile-glow"></div>
+                                </div>
+                                <div class="crown-effect">
+                                    <i class="fas fa-crown"></i>
+                                </div>
+                                <div class="sparkle" style="top: 10%; left: 20%;">✨</div>
+                                <div class="sparkle" style="top: 20%; right: 10%;">🌟</div>
+                                <div class="frame-decoration"></div>
+                                <div class="frame-glow"></div>
+                            </div>
+                            
+                            <!-- Romantic Text with Typing Effect -->
+                            <div class="hero-poem">
+                                <h2 class="hero-poem-title">
+                                    <span class="typing-text">إلى بسبوستي...</span>
+                                </h2>
+                                <div class="poem-lines">
+                                    <p class="poem-line animated">
+                                        <span class="word" style="--i:0">لو كان</span>
+                                        <span class="word" style="--i:1">للجمال وطن</span>
+                                        <span class="word" style="--i:2">لكنتي عاصمته</span>
+                                        <span class="word" style="--i:3">✨</span>
+                                    </p>
+                                    <p class="poem-line animated">
+                                        <span class="word" style="--i:4">ولو كان</span>
+                                        <span class="word" style="--i:5">للحب لغة</span>
+                                        <span class="word" style="--i:6">لما نطق الا بأسمك</span>
+                                        <span class="word" style="--i:7">💖</span>
+                                    </p>
+                                    
+                                    <div class="poem-divider">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                    
+                                    <p class="poem-line special animated">
+                                        "لو كان للحبِ وجهٌ..
+                                    </p>
+                                    <p class="poem-line special animated">
+                                        لكان وجهكِ.. ولو كان للجمالِ اسمٌ..
+                                    </p>
+                                    <p class="poem-line special animated">
+                                        لكان اسمكِ" ❤️
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-header">
+                        <div class="birthday-badge">
+                            <span class="badge-number">02</span>
+                            <span class="badge-text">يناير</span>
+                            <span class="badge-year">2024</span>
+                        </div>
+                        
+                        <h1 class="hero-title">
+                            <span class="title-line">عيد ميلاد</span>
+                            <span class="title-name">لبسنت</span>
+                        </h1>
+                        
+                        <p class="hero-subtitle">يومٌ خاص لروحٍ استثنائية</p>
+                    </div>
+                    
+                    <div class="hero-content">
+                        <!-- NEW: Enhanced Interactive Memory Grid -->
+                        <div class="memory-grid-container">
+                            <div class="memory-grid">
+                                <div class="memory-grid-item" data-memory="love">
+                                    <div class="memory-grid-icon">💖</div>
+                                    <div class="memory-grid-title">ذكريات الحب</div>
+                                    <div class="memory-grid-message hidden">
+                                        <p>كل لحظة معكِ هي قصة حب جديدة ترويها عيناكِ الجميلتان، قلبي ينبض باسمكِ</p>
+                                        <div class="memory-grid-animation">💕</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="memory-grid-item" data-memory="smile">
+                                    <div class="memory-grid-icon">😊</div>
+                                    <div class="memory-grid-title">ذكريات الضحك</div>
+                                    <div class="memory-grid-message hidden">
+                                        <p>ضحكتكِ هي أجمل موسيقى تسمعها أذني وأعذبها لقلبي، تنسيني كل هموم الدنيا</p>
+                                        <div class="memory-grid-animation">😂</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="memory-grid-item" data-memory="magic">
+                                    <div class="memory-grid-icon">✨</div>
+                                    <div class="memory-grid-title">لحظات سحرية</div>
+                                    <div class="memory-grid-message hidden">
+                                        <p>سحركِ يجعل كل لحظة عادية تصبح سحرية لا تُنسى، أنتِ السحر الحقيقي</p>
+                                        <div class="memory-grid-animation">🌟</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="memory-grid-item" data-memory="special">
+                                    <div class="memory-grid-icon">💝</div>
+                                    <div class="memory-grid-title">لحظات خاصة</div>
+                                    <div class="memory-grid-message hidden">
+                                        <p>كل لحظة معكِ هي لحظة خاصة تستحق أن تُحفر في ذاكرة القلب إلى الأبد</p>
+                                        <div class="memory-grid-animation">🎁</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="memory-display-area">
+                                <div class="memory-display-content">
+                                    <div class="display-icon">💭</div>
+                                    <h3 class="display-title">صندوق الذكريات الساحر</h3>
+                                    <p class="display-text" id="display-text">اختاري أي ذاكرة من الأعلى لترى رسالة خاصة</p>
+                                    <div class="display-animation hidden">
+                                        <div class="confetti-animation"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-message">
+                            <p>في هذا اليوم المميز، أردت أن أقدم لكِ هدية خاصة تعبر عن كل ما في قلبي. دعينا نبدأ رحلة جميلة مليئة بالمشاعر الجميلة.</p>
+                        </div>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-box">
+                                <div class="stat-icon">🎂</div>
+                                <div class="stat-info">
+                                    <h4>عيد ميلاد</h4>
+                                    <p>احتفال جديد</p>
+                                </div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-icon">✨</div>
+                                <div class="stat-info">
+                                    <h4>سنة جديدة</h4>
+                                    <p>أحلام تتحقق</p>
+                                </div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-icon">💖</div>
+                                <div class="stat-info">
+                                    <h4>حب دائم</h4>
+                                    <p>قلب ينبض</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-actions">
+                            <button id="start-journey" class="btn btn-primary">
+                                <i class="fas fa-play"></i>
+                                <span>بدء الرحلة</span>
+                            </button>
+                            <button d="toggle-music" class="btn btn-outline">
+                                <i class="fas fa-volume-up"></i>
+                                <span>تشغيل الموسيقى</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Poems Section -->
+            <section id="poems" class="page-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2 class="section-title">
+                            <i class="fas fa-feather-alt"></i>
+                            قصائد من القلب
+                        </h2>
+                        <p class="section-subtitle">كلمات تليق بجمال روحك</p>
+                    </div>
+                    
+                    <div class="poems-wrapper">
+                        <!-- Poem 1 -->
+                        <div class="poem-card">
+                            <div class="poem-header">
+                                <h3>إلى لبسنت</h3>
+                                <span class="poem-date">يناير 2024</span>
+                            </div>
+                            
+                            <div class="poem-content">
+                                <div class="poem-lines">
+                                    <div class="poem-line">
+                                        <span class="line-text">أبلغ عزيزًا في ثنايا القلب مُنزله</span>
+                                    </div>
+                                    <div class="poem-line">
+                                        <span class="line-text">أني وإن كنت لا ألقاه ألقاه</span>
+                                    </div>
+                                    <div class="poem-line">
+                                        <span class="line-text">وأن طرفي مُوصَول برؤيته</span>
+                                    </div>
+                                    <div class="poem-line">
+                                        <span class="line-text">وَإن تباعد عن سكناي سكناه</span>
+                                    </div>
+                                    
+                                    <div class="poem-divider">❦</div>
+                                    
+                                    <div class="poem-line">
+                                        <span class="line-text">يا ليته يعلم أني لست أذكره</span>
+                                    </div>
+                                    <div class="poem-line">
+                                        <span class="line-text">وكيف أذكره إذ لست أنساه</span>
+                                    </div>
+                                    <div class="poem-line">
+                                        <span class="line-text">يا من توهم أني لست أذكره</span>
+                                    </div>
+                                    <div class="poem-line">
+                                        <span class="line-text">والله يعلم أني لست أنساه</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="poem-actions">
+                                <button class="btn-poem-action" id="play-poem">
+                                    <i class="fas fa-volume-up"></i>
+                                    <span>سماع القصيدة</span>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Special Poem -->
+                        <div class="poem-card special-poem">
+                            <div class="poem-header">
+                                <h3>في جمالِ بَسنت...</h3>
+                                <span class="poem-date">إهداء خاص</span>
+                            </div>
+                            
+                            <div class="poem-content">
+                                <div class="poem-lines">
+                                    <div class="poem-line special">
+                                        <span class="line-text">بَسنتُ يا نُوراً أضاءَ مَساكنِي</span>
+                                        <span class="line-emoji">✨</span>
+                                    </div>
+                                    <div class="poem-line special">
+                                        <span class="line-text">يا فُتنةً في الروحِ سُكناها</span>
+                                        <span class="line-emoji">🌙</span>
+                                    </div>
+                                    
+                                    <div class="poem-divider">⚘</div>
+                                    
+                                    <div class="poem-line special">
+                                        <span class="line-text">أنتِ الجمالُ إذا الجمالُ تَباهى</span>
+                                        <span class="line-emoji">🌹</span>
+                                    </div>
+                                    <div class="poem-line special">
+                                        <span class="line-text">والبدرُ يَخجلُ مِن سَنا رُؤياها</span>
+                                        <span class="line-emoji">🌟</span>
+                                    </div>
+                                    
+                                    <div class="poem-divider">⚘</div>
+                                    
+                                    <div class="poem-line special">
+                                        <span class="line-text">خُلِقتِ مِن طِينِ المَلائكِ رِقّةً</span>
+                                        <span class="line-emoji">👼</span>
+                                    </div>
+                                    <div class="poem-line special">
+                                        <span class="line-text">والوردُ يأخُذُ عِطرَهُ مِن شَذاها</span>
+                                        <span class="line-emoji">🌸</span>
+                                    </div>
+                                    
+                                    <div class="poem-divider">⚘</div>
+                                    
+                                    <div class="poem-line special">
+                                        <span class="line-text">فكلُّ عامٍ وأنتِ في القلبِ نبضُهُ</span>
+                                        <span class="line-emoji">💓</span>
+                                    </div>
+                                    <div class="poem-line special">
+                                        <span class="line-text">يا مَن سَكنتِ الروحَ.. ما أحلاها</span>
+                                        <span class="line-emoji">💖</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="poem-footnote">
+                                <p>قصيدة كتبت من القلب... لقلب يستحق كل كلمات الدنيا</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Additional Content -->
+                    <div class="additional-content">
+                        <div class="audio-message">
+                            <div class="audio-header">
+                                <i class="fas fa-microphone-alt"></i>
+                                <h4>رسالة صوتية خاصة</h4>
+                            </div>
+                            <div class="audio-buttons">
+                                <button class="btn-audio-action" id="play-special-message">
+                                    <i class="fas fa-play-circle"></i>
+                                    <span>تشغيل الرسالة</span>
+                                </button>
+                            </div>
+                            <p class="audio-note">كلمات من القلب إلى القلب</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gallery Section -->
+            <section id="gallery" class="page-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2 class="section-title">
+                            <i class="fas fa-images"></i>
+                            معرض الذكريات
+                        </h2>
+                        <p class="section-subtitle">لحظات تبقى في القلب إلى الأبد</p>
+                    </div>
+                    
+                    <div class="gallery-stats">
+                        <div class="gallery-stat">
+                            <span class="stat-number">8</span>
+                            <span class="stat-label">لحظة</span>
+                        </div>
+                        <div class="gallery-stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">تفكير</span>
+                        </div>
+                        <div class="gallery-stat">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">حب</span>
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-container">
+                        <div class="gallery-main">
+                            <div class="main-image" id="main-image">
+                                <img src="1.png" alt="سحر لا ينتهي" id="gallery-main-img">
+                                <div class="image-overlay">
+                                    <div class="image-caption" id="image-caption">سحر لا ينتهي</div>
+                                    <!-- تم إزالة العداد هنا -->
+                                </div>
+                            </div>
+                            
+                            <div class="gallery-controls">
+                                <button class="gallery-btn prev-btn" id="prev-btn">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                                <button class="gallery-btn next-btn" id="next-btn">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="gallery-thumbnails" id="thumbnails">
+                            <!-- الثمبنلات سيتم توليدها بواسطة JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="gallery-description">
+                        <p>كل صورة تحمل قصة، وكل قصة تحمل ذكرى، وكل ذكرى تحمل قطعة من القلب</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Love Message Section -->
+            <section id="message" class="page-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2 class="section-title">
+                            <i class="fas fa-heart"></i>
+                            رسالة حب
+                        </h2>
+                        <p class="section-subtitle">من القلب إلى القلب</p>
+                    </div>
+                    
+                    <div class="envelope-container">
+                        <div class="envelope" id="love-envelope">
+                            <div class="envelope-front">
+                                <div class="envelope-seal" id="envelope-seal">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="envelope-info">
+                                    <div class="to">إلى: <span>لبسنت</span></div>
+                                    <div class="from">من: <span>قلب يحبك</span></div>
+                                </div>
+                                <div class="open-hint">إضغط لفتح الرسالة</div>
+                            </div>
+                            <div class="envelope-back">
+                                <div class="letter">
+                                    <div class="letter-header">
+                                        <div class="letter-date">02 يناير 2024</div>
+                                        <h3>رسالة في يوم ميلادك</h3>
+                                    </div>
+                                    <div class="letter-content">
+                                        <p>عزيزتي لبسنت،</p>
+                                        <p>في يوم ميلادك هذا، أريد أن أقول لكِ ما يدور في قلبي...</p>
+                                        <p>أنتِ النعمة التي لا أعرف كيف أشكر الله عليها، الهدية التي جعلت حياتي أجمل.</p>
+                                        <p>أتمنى لكِ في عيد ميلادك:</p>
+                                        <ul class="wish-list">
+                                            <li><i class="fas fa-heart"></i> سعادة لا تنتهي</li>
+                                            <li><i class="fas fa-heartbeat"></i> صحة دائمة وعافية</li>
+                                            <li><i class="fas fa-star"></i> نجاح في كل ما تخططين</li>
+                                            <li><i class="fas fa-gem"></i> حب يحيط بكِ من كل مكان</li>
+                                        </ul>
+                                        <p>شكراً لأنكِ أنتِ... شكراً لأنكِ في حياتي.</p>
+                                        <div class="letter-signature">
+                                            <p>I LOVE YOU♥️</p>
+                                            <div class="signature">💖</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="message-actions">
+                        <button class="btn btn-outline" id="magic-btn">
+                            <i class="fas fa-wand-magic-sparkles"></i>
+                            <span>كشف السر السحري</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- NEW: Quiz Game Section -->
+            <section id="game" class="page-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2 class="section-title">
+                            <i class="fas fa-brain"></i>
+                            اختبر معرفتك بلبسنت
+                        </h2>
+                        <p class="section-subtitle">كم تعرفين عن نفسكِ؟ اختاري الإجابات الصحيحة!</p>
+                    </div>
+                    
+                    <div class="quiz-game-container">
+                        <div class="quiz-header">
+                            <div class="quiz-stats">
+                                <div class="quiz-stat">
+                                    <span class="quiz-stat-number" id="score">0</span>
+                                    <span class="quiz-stat-label">النقاط</span>
+                                </div>
+                                <div class="quiz-stat">
+                                    <span class="quiz-stat-number" id="question-count">1</span>
+                                    <span class="quiz-stat-label">/ 5</span>
+                                </div>
+                                <div class="quiz-stat">
+                                    <span class="quiz-stat-number" id="time">30</span>
+                                    <span class="quiz-stat-label">ثانية</span>
+                                </div>
+                            </div>
+                            
+                            <div class="quiz-progress">
+                                <div class="progress-fill" id="quiz-progress"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-question-container">
+                            <div class="quiz-question" id="quiz-question">
+                                <h3>ما هو الشيء الذي يجعلكِ سعيدة دائماً؟</h3>
+                            </div>
+                            
+                            <div class="quiz-options" id="quiz-options">
+                                <div class="quiz-option" data-correct="true">
+                                    <span class="option-text">قضاء وقت مع الأحبة</span>
+                                    <span class="option-icon">💕</span>
+                                </div>
+                                <div class="quiz-option" data-correct="false">
+                                    <span class="option-text">الطعام اللذيذ</span>
+                                    <span class="option-icon">🍕</span>
+                                </div>
+                                <div class="quiz-option" data-correct="false">
+                                    <span class="option-text">النوم لساعات طويلة</span>
+                                    <span class="option-icon">😴</span>
+                                </div>
+                                <div class="quiz-option" data-correct="false">
+                                    <span class="option-text">التسوق</span>
+                                    <span class="option-icon">🛍️</span>
+                                </div>
+                            </div>
+                            
+                            <div class="quiz-feedback" id="quiz-feedback">
+                                <div class="feedback-content">
+                                    <div class="feedback-icon">💭</div>
+                                    <p class="feedback-text">اختر إجابة لتبدأ اللعبة!</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-controls">
+                            <button class="btn btn-outline" id="prev-question">
+                                <i class="fas fa-arrow-right"></i>
+                                <span>السؤال السابق</span>
+                            </button>
+                            <button class="btn btn-primary" id="next-question">
+                                <i class="fas fa-arrow-left"></i>
+                                <span>السؤال التالي</span>
+                            </button>
+                            <button class="btn btn-primary" id="restart-quiz">
+                                <i class="fas fa-redo"></i>
+                                <span>إعادة الاختبار</span>
+                            </button>
+                        </div>
+                        
+                        <div class="quiz-results hidden" id="quiz-results">
+                            <div class="results-content">
+                                <h2>🎉 مبروك! انتهيتِ من الاختبار</h2>
+                                <div class="results-score">
+                                    <span class="score-number" id="final-score">0</span>
+                                    <span class="score-text">/ 50 نقطة</span>
+                                </div>
+                                <div class="results-message" id="results-message">
+                                    <p>معرفتك بنفسكِ ممتازة!</p>
+                                </div>
+                                <button class="btn btn-primary" id="share-results">
+                                    <i class="fas fa-share"></i>
+                                    <span>مشاركة النتيجة</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- UPDATED: Wishes Section -->
+            <section id="wishes" class="page-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2 class="section-title">
+                            <i class="fas fa-birthday-cake"></i>
+                            تـمـنـيـاتـي لـكِ
+                        </h2>
+                        <p class="section-subtitle">في يوم ميلادكِ الجميل</p>
+                    </div>
+                    
+                    <!-- Wishes Categories -->
+                    <div class="wishes-categories">
+                        <div class="category-buttons">
+                            <button class="category-btn active" data-category="all">كل التمنيات</button>
+                            <button class="category-btn" data-category="love">تمنيات الحب</button>
+                            <button class="category-btn" data-category="success">تمنيات النجاح</button>
+                            <button class="category-btn" data-category="health">تمنيات الصحة</button>
+                            <button class="category-btn" data-category="happiness">تمنيات السعادة</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Organized Wishes Grid -->
+                    <div class="organized-wishes-grid">
+                        <!-- Love Wishes -->
+                        <div class="wish-category" data-category="love">
+                            <h3 class="category-title"><i class="fas fa-heart"></i> تمنيات الحب</h3>
+                            <div class="category-wishes">
+                                <div class="organized-wish-card">
+                                    <div class="wish-card-header">
+                                        <div class="wish-icon">💘</div>
+                                        <h4>حب أبدي</h4>
+                                    </div>
+                                    <div class="wish-card-content">
+                                        <p>أن يظل قلبكِ مليئاً بالحب الذي لا ينتهي، حب يزداد كل يوم ويقوى مع الوقت</p>
+                                        <div class="wish-blessing">❤️ الله يحفظ قلبكِ ❤️</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="organized-wish-card">
+                                    <div class="wish-card-header">
+                                        <div class="wish-icon">👰‍♀️</div>
+                                        <h4>زوج صالح</h4>
+                                    </div>
+                                    <div class="wish-card-content">
+                                        <p>أن يرزقكِ الله زوجاً صالحاً يحبكِ ويكرمكِ ويجعلكِ سعيدة طوال العمر</p>
+                                        <div class="wish-blessing">💍 وفقكِ الله 💍</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Success Wishes -->
+                        <div class="wish-category" data-category="success">
+                            <h3 class="category-title"><i class="fas fa-trophy"></i> تمنيات النجاح</h3>
+                            <div class="category-wishes">
+                                <div class="organized-wish-card">
+                                    <div class="wish-card-header">
+                                        <div class="wish-icon">🎓</div>
+                                        <h4>تفوق دراسي</h4>
+                                    </div>
+                                    <div class="wish-card-content">
+                                        <p>أن تحققي أعلى الدرجات والنجاح في دراستكِ وتصل إلى كل ما تتمنين</p>
+                                        <div class="wish-blessing">📚 بالتوفيق 📚</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="organized-wish-card">
+                                    <div class="wish-card-header">
+                                        <div class="wish-icon">💼</div>
+                                        <h4>نجاح مهني</h4>
+                                    </div>
+                                    <div class="wish-card-content">
+                                        <p>أن تنجحي في عملكِ وتكوني متميزة في مجالكِ وتحقيقي كل طموحاتكِ</p>
+                                        <div class="wish-blessing">🚀 إلى القمة 🚀</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Health Wishes -->
+                        <div class="wish-category" data-category="health">
+                            <h3 class="category-title"><i class="fas fa-heartbeat"></i> تمنيات الصحة</h3>
+                            <div class="category-wishes">
+                                <div class="organized-wish-card">
+                                    <div class="wish-card-header">
+                                        <div class="wish-icon">💪</div>
+                                        <h4>صحة وعافية</h4>
+                                    </div>
+                                    <div class="wish-card-content">
+                                        <p>أن تبقى دائمة الصحة والعافية، خالية من الأمراض والأوجاع</p>
+                                        <div class="wish-blessing">🌿 عافية دائمة 🌿</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="organized-wish-card">
+                                    <div class="wish-card-header">
+                                        <div class="wish-icon">😊</div>
+                                        <h4>نفسية سليمة</h4>
+                                    </div>
+                                    <div class="wish-card-content">
+                                        <p>أن يمنحكِ الله الراحة النفسية والطمأنينة والسلام الداخلي</p>
+                                        <div class="wish-blessing">☮️ سلام نفسي ☮️</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Happiness Wishes -->
+                        <div class="wish-category" data-category="happiness">
+                            <h3 class="category-title"><i class="fas fa-smile"></i> تمنيات السعادة</h3>
+                            <div class="category-wishes">
+                                <div class="organized-wish-card">
+                                    <div class="wish-card-header">
+                                        <div class="wish-icon">😄</div>
+                                        <h4>سعادة دائمة</h4>
+                                    </div>
+                                    <div class="wish-card-content">
+                                        <p>أن تملأ السعادة قلبكِ وتكوني سعيدة كل أيام حياتكِ</p>
+                                        <div class="wish-blessing">🌈 سعادة لا تنتهي 🌈</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="organized-wish-card">
+                                    <div class="wish-card-header">
+                                        <div class="wish-icon">🎉</div>
+                                        <h4>فرح وبهجة</h4>
+                                    </div>
+                                    <div class="wish-card-content">
+                                        <p>أن تعيشي أيامكِ مليئة بالفرح والبهجة والضحك</p>
+                                        <div class="wish-blessing">🎊 فرح دائم 🎊</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Wish Counter -->
+                    <div class="wish-counter">
+                        <div class="counter-content">
+                            <h3><i class="fas fa-gift"></i> عدد التمنيات لكِ</h3>
+                            <div class="counter-number">
+                                <span id="total-wishes">8</span>
+                                <span class="counter-label">تمنية</span>
+                            </div>
+                            <p class="counter-note">كل تمنية تحمل حباً ومشاعر صادقة</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Final Message -->
+                    <div class="final-message">
+                        <div class="message-box">
+                            <h2>عيد ميلاد سعيد يا لبسنت! 🎉</h2>
+                            <p>شكراً لأنكِ جزء جميل من هذا الكون. أتمنى لكِ سنة جديدة مليئة بالإنجازات والأحلام الجميلة.</p>
+                            <div class="love-signature">
+                                <span>❤️ كل الحب والتقدير ❤️</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+        
+        <!-- Main Navigation -->
+        <nav class="main-navigation">
+            <div class="nav-container">
+                <button class="nav-item active" data-section="home">
+                    <div class="nav-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <span class="nav-label">الرئيسية</span>
+                </button>
+                
+                <button class="nav-item" data-section="poems">
+                    <div class="nav-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <span class="nav-label">القصائد</span>
+                </button>
+                
+                <button class="nav-item" data-section="gallery">
+                    <div class="nav-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <span class="nav-label">المعرض</span>
+                </button>
+                
+                <button class="nav-item" data-section="message">
+                    <div class="nav-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <span class="nav-label">الرسالة</span>
+                </button>
+                
+                <button class="nav-item" data-section="game">
+                    <div class="nav-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <span class="nav-label">اللعبة</span>
+                </button>
+
+                <button class="nav-item" data-section="wishes">
+                    <div class="nav-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <span class="nav-label">التمنيات</span>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Scroll to Top Button -->
+        <button class="scroll-top-btn" id="scroll-top">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+        
+        <!-- Page Indicators -->
+        <div class="page-indicators">
+            <div class="page-indicator active" data-section="home"></div>
+            <div class="page-indicator" data-section="poems"></div>
+            <div class="page-indicator" data-section="gallery"></div>
+            <div class="page-indicator" data-section="message"></div>
+            <div class="page-indicator" data-section="game"></div>
+            <div class="page-indicator" data-section="wishes"></div>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="bg-music" loop>
+        <source src="A.mp3" type="audio/mpeg">
+        <source src="https://assets.mixkit.co/music/preview/mixkit-happy-birthday-to-you-443.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="voice-poem">
+        <source src="Mu.mp3" type="audio/mpeg">
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-sunset-687.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="special-message">
+        <source src="mesic.mp3" type="audio/mpeg">
+        <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-sunset-687.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="sfx-magic">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-magic-sparkle-300.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="sfx-pop">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-balloon-pop-2928.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="sfx-explosion">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-party-horn-sound-2927.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="sfx-correct">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-correct-answer-tone-2870.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="sfx-wrong">
+        <source src="https://assets.mixkit.co/sfx/preview/mixkit-wrong-answer-fail-notification-946.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
